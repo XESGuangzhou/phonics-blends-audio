@@ -1,0 +1,106 @@
+{
+  "product": "20天辅音组合自然拼读训练营",
+  "generatedAt": "2026-12-30T01:26:19Z",
+  "days": {
+    "day01": {
+      "1": "audio/day01-1.m4a",
+      "2": "audio/day01-2.m4a",
+      "3": null
+    },
+    "day02": {
+      "1": "audio/day02-1.m4a",
+      "2": "audio/day02-2.m4a",
+      "3": null
+    },
+    "day03": {
+      "1": "audio/day03-1.m4a",
+      "2": "audio/day03-2.m4a",
+      "3": null
+    },
+    "day04": {
+      "1": "audio/day04-1.m4a",
+      "2": "audio/day04-2.m4a",
+      "3": null
+    },
+    "day05": {
+      "1": "audio/day05-1.m4a",
+      "2": "audio/day05-2.m4a",
+      "3": null
+    },
+    "day06": {
+      "1": "audio/day06-1.m4a",
+      "2": "audio/day06-2.m4a",
+      "3": null
+    },
+    "day07": {
+      "1": "audio/day07-1.m4a",
+      "2": "audio/day07-2.m4a",
+      "3": null
+    },
+    "day08": {
+      "1": "audio/day08-1.m4a",
+      "2": "audio/day08-2.m4a",
+      "3": null
+    },
+    "day09": {
+      "1": "audio/day09-1.m4a",
+      "2": "audio/day09-2.m4a",
+      "3": null
+    },
+    "day10": {
+      "1": "audio/day10-1.m4a",
+      "2": "audio/day10-2.m4a",
+      "3": null
+    },
+    "day11": {
+      "1": "audio/day11-1.m4a",
+      "2": "audio/day11-2.m4a",
+      "3": "audio/day11-3.m4a"
+    },
+    "day12": {
+      "1": "audio/day12-1.m4a",
+      "2": "audio/day12-2.m4a",
+      "3": "audio/day12-3.m4a"
+    },
+    "day13": {
+      "1": "audio/day13-1.m4a",
+      "2": "audio/day13-2.m4a",
+      "3": "audio/day13-3.m4a"
+    },
+    "day14": {
+      "1": "audio/day14-1.m4a",
+      "2": "audio/day14-2.m4a",
+      "3": "audio/day14-3.m4a"
+    },
+    "day15": {
+      "1": "audio/day15-1.m4a",
+      "2": "audio/day15-2.m4a",
+      "3": "audio/day15-3.m4a"
+    },
+    "day16": {
+      "1": "audio/day16-1.m4a",
+      "2": "audio/day16-2.m4a",
+      "3": "audio/day16-3.m4a"
+    },
+    "day17": {
+      "1": "audio/day17-1.m4a",
+      "2": "audio/day17-2.m4a",
+      "3": "audio/day17-3.m4a"
+    },
+    "day18": {
+      "1": "audio/day18-1.m4a",
+      "2": "audio/day18-2.m4a",
+      "3": "audio/day18-3.m4a"
+    },
+    "day19": {
+      "1": "audio/day19-1.m4a",
+      "2": "audio/day19-2.m4a",
+      "3": "audio/day19-3.m4a"
+    },
+    "day20": {
+      "1": "audio/day20-1.m4a",
+      "2": "audio/day20-2.m4a",
+      "3": "audio/day20-3.m4a"
+    }
+  }
+}
